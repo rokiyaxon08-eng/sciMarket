@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SciMarket — Ilmiy maqola va tezislar savdo platformasi</title>
+  <meta name="description" content="Talabalar, magistrantlar, tadqiqotchilar va o'qituvchilar uchun ilmiy maqolalar, tezislar, dissertatsiya boblari va o'quv materiallari marketpleysi." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Asosiy kontentga o'tish</a>
+
+  <!-- Top Utility / Demo Role Bar -->
+  <div class="utility-bar" aria-label="Tezkor rol va tizim holati">
+    <div class="container utility-bar__inner">
+      <div class="utility-bar__left">
+        <span class="utility-badge">SciMarket MVP v1.0</span>
+        <span class="utility-bar__note">O'zbekiston ilmiy materiallar marketpleysi · To'lovlar: Payme, Click, Uzum Pay</span>
+      </div>
+      <div class="utility-bar__right">
+        <label for="quick-role-switch" class="utility-bar__label">Demo kirish:</label>
+        <select id="quick-role-switch" class="utility-select" aria-label="Rolni tezkor almashtirish">
+          <option value="guest">Mehmon (ro'yxatdan o'tmagan)</option>
+          <option value="buyer">Xaridor (Aziza Karimova)</option>
+          <option value="seller">Sotuvchi / Muallif (Dr. Dilshod Rahimov)</option>
+          <option value="moderator">Moderator (Nodira Alimova)</option>
+          <option value="admin">Admin (Super Admin)</option>
+        </select>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header" id="site-header"></header>
+
+  <!-- Main SPA Mount -->
+  <main id="main-content" class="main-content" tabindex="-1"></main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <!-- Modals & Drawers -->
+  <div id="modal-root" aria-live="polite"></div>
+  <div id="toast-root" class="toast-root" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Scripts (classic defer for both file:// and http:// compatibility) -->
+  <script defer src="js/data.js"></script>
+  <script defer src="js/utils.js"></script>
+  <script defer src="js/store.js"></script>
+  <script defer src="js/pages-public.js"></script>
+  <script defer src="js/pages-checkout.js"></script>
+  <script defer src="js/pages-cabinet.js"></script>
+  <script defer src="js/pages-admin.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>
